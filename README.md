@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**UmberAeternum/UmberAeternum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <a href="https://github.com/UmberAeternum">
+    <img src="./assets/hero-hud.svg" alt="UmberAeternum Systems Architecture HUD" width="100%" />
+  </a>
 
-Here are some ideas to get you started:
+  <br /><br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <a href="https://github.com/UmberAeternum">
+    <img src="./assets/terminal-hud.svg" alt="UmberAeternum Terminal Session" width="100%" />
+  </a>
+
+  <br /><br />
+
+  <a href="https://github.com/UmberAeternum?tab=repositories">
+    <img src="./assets/projects-schematic.svg" alt="Active Engineering Schematics" width="100%" />
+  </a>
+
+  <br /><br />
+
+  <sub><code>SYS.END // システム終了 ・ FIN DE TRANSMISIÓN</code></sub>
+
+</div>
